@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "3+uMmsIzm95bF68T9ISMGu4EAvMcG7e5QtyQMtc9e7s=",
+  "Source": "TodoWebApp",
+  "BasePath": "_content/TodoWebApp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
