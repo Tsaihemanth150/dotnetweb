@@ -6,7 +6,7 @@ on:
       - 'v*'  # Trigger on version tags like v1.0.0
 
 permissions:
-  contents: write  # Still good to keep for completeness
+  contents: write  # Needed so GITHUB_TOKEN can publish releases
 
 jobs:
   build:
@@ -36,5 +36,5 @@ jobs:
       uses: ncipollo/release-action@v1
       with:
         artifacts: publish_output/**
-        token: ${{ secrets.RELEASE_PAT }}   # Use PAT here
+        token: ${{ secrets.GITHUB_TOKEN }}   # ✅ safer than PAT
         tag: ${{ github.ref_name }}
